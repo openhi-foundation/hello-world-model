@@ -1,3 +1,3 @@
-# Hello World Model
+# Hello World Model (HWM)
 
-Starter model repository for OpenHI.
+Code, documentation, and release artifacts are coming soon.
